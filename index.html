@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Mapa interactivo de los ecosistemas del Ecuador y sus modalidades de turismo."
+    />
+
+    <title>Ecosistemas del Ecuador</title>
+  </head>
+
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a href="#" class="brand">
+          <span class="brand-icon">🌿</span>
+
+          <span class="brand-text">
+            <strong>Ecosistemas del Ecuador</strong>
+            <small>y sus modalidades de turismo</small>
+          </span>
+        </a>
+
+        <button
+          id="mobile-menu-button"
+          class="mobile-menu-button"
+          type="button"
+          aria-label="Abrir menú"
+        >
+          ☰
+        </button>
+      </header>
+
+      <main class="application-layout">
+        <aside
+          id="filters-sidebar"
+          class="filters-sidebar"
+          aria-label="Filtros del mapa"
+        >
+          <section class="sidebar-section">
+            <div class="section-title">
+              <span>⚲</span>
+              <h2>Filtros</h2>
+            </div>
+
+            <div class="filter-group">
+              <h3>Región</h3>
+
+              <label class="filter-option">
+                <input type="checkbox" name="region" value="Costa" checked />
+                <span>Costa</span>
+              </label>
+
+              <label class="filter-option">
+                <input type="checkbox" name="region" value="Sierra" checked />
+                <span>Sierra</span>
+              </label>
+
+              <label class="filter-option">
+                <input type="checkbox" name="region" value="Amazonía" checked />
+                <span>Amazonía</span>
+              </label>
+
+              <label class="filter-option">
+                <input type="checkbox" name="region" value="Insular" checked />
+                <span>Insular — Galápagos</span>
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <h3>Modalidad turística</h3>
+
+              <div id="tourism-filters"></div>
+            </div>
+
+            <button
+              id="clear-filters-button"
+              class="secondary-button"
+              type="button"
+            >
+              ↻ Limpiar filtros
+            </button>
+          </section>
+
+          <section class="sidebar-section">
+            <h3 class="legend-heading">Leyenda de ecosistemas</h3>
+            <div id="ecosystem-legend"></div>
+          </section>
+        </aside>
+
+        <section class="map-section" id="inicio">
+          <div
+            id="map"
+            role="application"
+            aria-label="Mapa interactivo del Ecuador"
+          ></div>
+
+          <div class="map-toolbar">
+            <button id="layers-button" type="button">▱ Capas</button>
+            <button id="places-button" type="button">
+              ⌖ Sitios turísticos
+            </button>
+            <button id="province-highlight-button" type="button">
+              ◉ Ocultar provincia
+            </button>
+            <button id="routes-button" type="button">⌁ Rutas</button>
+            <button id="print-button" type="button">▣ Imprimir</button>
+          </div>
+
+          <div id="map-status" class="map-status">
+            Selecciona una provincia para visualizar su información.
+          </div>
+        </section>
+
+        <aside
+          id="information-panel"
+          class="information-panel"
+          aria-label="Información de la provincia"
+        >
+          <div class="empty-panel">
+            <div class="empty-panel-icon">🗺️</div>
+            <h2>Selecciona una provincia</h2>
+            <p>
+              Haz clic sobre una provincia para conocer sus ecosistemas,
+              modalidades turísticas y lugares destacados.
+            </p>
+          </div>
+        </aside>
+      </main>
+
+      <section id="bibliografia" class="bibliography-section">
+        <div class="content-container">
+          <span class="section-label">Investigación académica</span>
+          <h2>Bibliografía y fuentes de información</h2>
+
+          <ol class="bibliography-list">
+            <li>
+              Ministerio del Ambiente, Agua y Transición Ecológica. Mapa de
+              ecosistemas del Ecuador continental.
+            </li>
+            <li>Instituto Geográfico Militar. Cartografía base del Ecuador.</li>
+            <li>
+              Ministerio de Turismo del Ecuador. Información turística nacional.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

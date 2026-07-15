@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updatedAt": "2026-07-14",
+  "sites": [
+    {
+      "id": "quito-historico",
+      "province": "Pichincha",
+      "name": "Centro Histórico de Quito",
+      "latitude": -0.220164,
+      "longitude": -78.512327,
+      "tourismTypes": ["turismo-cultural"]
+    },
+    {
+      "id": "mindo",
+      "province": "Pichincha",
+      "name": "Mindo",
+      "latitude": -0.052911,
+      "longitude": -78.774314,
+      "tourismTypes": [
+        "ecoturismo",
+        "observacion-aves",
+        "turismo-aventura"
+      ]
+    }
+  ]
+}

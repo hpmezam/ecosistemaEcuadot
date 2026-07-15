@@ -1,0 +1,227 @@
+.information-panel {
+  position: relative;
+  z-index: 800;
+
+  overflow-y: auto;
+
+  border-left: 1px solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: -5px 0 18px rgb(0 0 0 / 7%);
+}
+
+.empty-panel {
+  display: grid;
+  min-height: 100%;
+  padding: 40px;
+  place-content: center;
+  text-align: center;
+}
+
+.empty-panel-icon {
+  margin-bottom: 18px;
+  font-size: 56px;
+}
+
+.empty-panel h2 {
+  margin: 0 0 12px;
+}
+
+.empty-panel p {
+  max-width: 330px;
+  margin: 0;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.panel-header {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 58px;
+  padding: 0 20px;
+
+  color: white;
+  background: var(--color-primary-900);
+}
+
+.panel-header h2 {
+  margin: 0;
+  font-size: 21px;
+  text-transform: uppercase;
+}
+
+.close-panel-button {
+  border: 0;
+  color: white;
+  background: transparent;
+  font-size: 25px;
+}
+
+.panel-content {
+  padding: 20px;
+}
+
+.province-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  margin-bottom: 22px;
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  overflow: hidden;
+}
+
+.summary-item {
+  padding: 13px 15px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.summary-item:nth-child(odd) {
+  border-right: 1px solid var(--color-border);
+}
+
+.summary-label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--color-text-secondary);
+  font-size: 12px;
+}
+
+.summary-value {
+  font-weight: 700;
+}
+
+.panel-section {
+  padding: 20px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.panel-section:first-of-type {
+  border-top: 0;
+}
+
+.panel-section h3 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.panel-section p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ecosystem-tag,
+.tourism-tag {
+  padding: 7px 10px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.tourism-tag {
+  color: var(--color-primary-800);
+  background: var(--color-primary-100);
+}
+
+.tourism-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+}
+
+.tourism-card {
+  display: grid;
+  min-height: 82px;
+  padding: 10px;
+  place-items: center;
+
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+
+  text-align: center;
+}
+
+.tourism-icon {
+  font-size: 22px;
+}
+
+.tourism-name {
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.tourist-place-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tourist-place-list li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 13px;
+}
+
+.tourist-place-list li::before {
+  position: absolute;
+  left: 0;
+  content: "●";
+  color: var(--color-primary-600);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 10px;
+  background: #e2e2e2;
+  aspect-ratio: 16 / 10;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition);
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.fact-box {
+  padding: 16px;
+
+  border: 1px solid #b8dcc5;
+  border-radius: 12px;
+
+  background: var(--color-primary-50);
+}
+
+.fact-box strong {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--color-primary-800);
+}

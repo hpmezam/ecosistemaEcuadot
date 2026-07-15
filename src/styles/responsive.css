@@ -1,0 +1,111 @@
+@media (max-width: 1250px) {
+  :root {
+    --sidebar-width: 260px;
+    --panel-width: 410px;
+  }
+
+  .main-navigation {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 1050px) {
+  .application-layout {
+    grid-template-columns: 250px minmax(0, 1fr);
+  }
+
+  .information-panel {
+    position: fixed;
+    z-index: 1200;
+    top: var(--topbar-height);
+    right: 0;
+    bottom: 0;
+
+    width: min(460px, 100%);
+    transform: translateX(100%);
+    transition: transform var(--transition);
+  }
+
+  .information-panel.is-open {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --topbar-height: 72px;
+  }
+
+  .topbar {
+    padding: 0 16px;
+  }
+
+  .brand-icon {
+    font-size: 32px;
+  }
+
+  .brand-text strong {
+    font-size: 18px;
+  }
+
+  .brand-text small {
+    font-size: 12px;
+  }
+
+  .main-navigation {
+    display: none;
+  }
+
+  .mobile-menu-button {
+    display: block;
+  }
+
+  .application-layout {
+    display: block;
+    height: calc(100vh - var(--topbar-height));
+    min-height: 550px;
+  }
+
+  .filters-sidebar {
+    position: fixed;
+    z-index: 1250;
+    top: var(--topbar-height);
+    bottom: 0;
+    left: 0;
+
+    width: min(310px, 90vw);
+
+    transform: translateX(-100%);
+    transition: transform var(--transition);
+  }
+
+  .filters-sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .map-section,
+  #map {
+    height: 100%;
+    min-height: 550px;
+  }
+
+  .map-toolbar {
+    bottom: 15px;
+    width: calc(100% - 30px);
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+
+  .map-status {
+    top: 10px;
+  }
+
+  .tourist-place-list {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}

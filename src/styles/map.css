@@ -1,0 +1,107 @@
+.map-section {
+  position: relative;
+  min-width: 0;
+  background: #dae8df;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+  min-height: 650px;
+}
+
+.map-toolbar {
+  position: absolute;
+  z-index: 700;
+  bottom: 24px;
+  left: 50%;
+
+  display: flex;
+  gap: 8px;
+
+  padding: 10px;
+
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 14px;
+
+  background: rgb(255 255 255 / 94%);
+  box-shadow: var(--shadow-medium);
+
+  transform: translateX(-50%);
+  backdrop-filter: blur(10px);
+}
+
+.map-toolbar button {
+  min-height: 40px;
+  padding: 0 14px;
+
+  border: 0;
+  border-radius: 8px;
+
+  color: var(--color-text);
+  background: transparent;
+  white-space: nowrap;
+}
+
+.map-toolbar button:hover {
+  color: var(--color-primary-800);
+  background: var(--color-primary-50);
+}
+
+.map-status {
+  position: absolute;
+  z-index: 700;
+  top: 16px;
+  left: 50%;
+
+  max-width: calc(100% - 40px);
+  padding: 10px 16px;
+
+  border-radius: 30px;
+
+  color: var(--color-primary-900);
+  background: rgb(255 255 255 / 92%);
+  box-shadow: var(--shadow-small);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  transform: translateX(-50%);
+  backdrop-filter: blur(8px);
+}
+
+.province-tooltip {
+  border: 0 !important;
+  border-radius: 6px !important;
+
+  color: white !important;
+  background: var(--color-primary-900) !important;
+  box-shadow: var(--shadow-small) !important;
+
+  font-weight: 700;
+}
+
+.province-tooltip::before {
+  border-top-color: var(--color-primary-900) !important;
+}
+
+.custom-tourist-marker {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+
+  border: 3px solid white;
+  border-radius: 50%;
+
+  color: white;
+  background: var(--color-primary-700);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+
+  font-size: 17px;
+}
+
+/* Evita el rectángulo negro de enfoque al seleccionar una provincia */
+#map .leaflet-interactive:focus {
+  outline: none !important;
+}
